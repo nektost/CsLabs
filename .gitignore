@@ -1,0 +1,9 @@
+# Временные файлы Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Файлы настроек
+*.json
